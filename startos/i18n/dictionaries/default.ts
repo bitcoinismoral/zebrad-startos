@@ -14,10 +14,10 @@ const dict = {
   Configuration: 9,
   // actions/config/mining.ts
   'Miner Address': 10,
-  "The Zcash address that block rewards from getblocktemplate are paid to. Needed only if you point mining software or a pool at this node's RPC. A transparent (t1/t3), Sapling (zs) or unified (u1) address.": 11,
-  'Must be a Mainnet Zcash address starting with t1, t3, zs1 or u1.': 12,
+  "The Zcash address that block rewards from getblocktemplate are paid to. Needed only if you point mining software or a pool at this node's RPC. A transparent (t1/t3) address, or a unified (u1) address with an Orchard or transparent receiver. Sapling-only addresses are refused by Zebra 8.": 11,
+  'Must be a Mainnet Zcash address starting with t1, t3 or u1.': 12,
   'Coinbase Memo': 13,
-  'Optional memo attached to the shielded coinbase output of blocks you mine. Only used with a Sapling or unified miner address.': 14,
+  'Optional memo attached to the shielded coinbase output of blocks you mine. Only used when the unified miner address is paid at its Orchard receiver.': 14,
   'Mining Settings': 15,
   'Set the payout address Zebra uses when mining software requests block templates over RPC.': 16,
   // actions/config/peers.ts

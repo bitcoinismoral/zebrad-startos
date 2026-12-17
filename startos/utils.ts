@@ -35,7 +35,7 @@ export const lwdInterfaceId = 'lightwalletd'
 export const rpcUsername = 'zebra'
 
 /**
- * Zebra 7.0.0's built-in Mainnet DNS seeders (zebra-network/src/config.rs).
+ * Zebra 8.0.1's built-in Mainnet DNS seeders (zebra-network/src/config.rs).
  * `initial_mainnet_peers` replaces this list wholesale, so user-added peers
  * are written alongside it, never instead of it.
  */

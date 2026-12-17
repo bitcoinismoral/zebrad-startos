@@ -16,12 +16,12 @@ export const manifest = setupManifest({
   volumes: ['startos', 'zebra', 'lightwalletd'],
   images: {
     zebra: {
-      source: { dockerTag: 'zfnd/zebra:7.0.0' },
+      source: { dockerTag: 'zfnd/zebra:8.0.1' },
       arch: ['x86_64'],
     },
     // electriccoinco/lightwalletd publishes amd64 only.
     lightwalletd: {
-      source: { dockerTag: 'electriccoinco/lightwalletd:v0.6.1' },
+      source: { dockerTag: 'electriccoinco/lightwalletd:v0.7.0' },
       arch: ['x86_64'],
     },
   },

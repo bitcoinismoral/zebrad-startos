@@ -8,16 +8,16 @@ const inputSpec = InputSpec.of({
   miner_address: Value.text({
     name: i18n('Miner Address'),
     description: i18n(
-      "The Zcash address that block rewards from getblocktemplate are paid to. Needed only if you point mining software or a pool at this node's RPC. A transparent (t1/t3), Sapling (zs) or unified (u1) address.",
+      "The Zcash address that block rewards from getblocktemplate are paid to. Needed only if you point mining software or a pool at this node's RPC. A transparent (t1/t3) address, or a unified (u1) address with an Orchard or transparent receiver. Sapling-only addresses are refused by Zebra 8.",
     ),
     required: false,
     default: null,
     placeholder: 'u1…',
     patterns: [
       {
-        regex: '^(t1|t3|zs1|u1)[0-9a-zA-Z]+$',
+        regex: '^(t1|t3|u1)[0-9a-zA-Z]+$',
         description: i18n(
-          'Must be a Mainnet Zcash address starting with t1, t3, zs1 or u1.',
+          'Must be a Mainnet Zcash address starting with t1, t3 or u1.',
         ),
       },
     ],
@@ -25,7 +25,7 @@ const inputSpec = InputSpec.of({
   miner_memo: Value.text({
     name: i18n('Coinbase Memo'),
     description: i18n(
-      'Optional memo attached to the shielded coinbase output of blocks you mine. Only used with a Sapling or unified miner address.',
+      'Optional memo attached to the shielded coinbase output of blocks you mine. Only used when the unified miner address is paid at its Orchard receiver.',
     ),
     required: false,
     default: null,
